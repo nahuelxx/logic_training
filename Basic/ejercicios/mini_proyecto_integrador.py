@@ -30,7 +30,7 @@ mis_productos = {
     # Listar productos disponibles
 def listar_productos():
     print("\n--- Productos disponibles ---")
-    for nombre, producto in mis_productos.items():
+    for _, producto in mis_productos.items():
         print(f"{producto.nombre} | Precio: ${producto.precio} | Stock: {producto.stock}")
 
 
